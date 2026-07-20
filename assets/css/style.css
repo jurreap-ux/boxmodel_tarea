@@ -1,0 +1,111 @@
+/* ===================================================
+   RESET Y CONFIGURACIÓN BASE
+   =================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Requisito obligatorio */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f9fa; /* Fondo gris claro idéntico al catálogo ejemplo */
+    color: #333333;
+    padding: 40px 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    color: #222222;
+    margin-bottom: 5px;
+}
+
+header .subtitulo {
+    font-size: 1.1rem;
+    color: #777777;
+}
+
+/* ===================================================
+   CONTENEDOR PADRE (DISPLAY FLEX REQUERIDO)
+   =================================================== */
+.productos {
+    display: flex;         /* Requisito obligatorio */
+    flex-wrap: wrap;       /* Permite que las tarjetas bajen ordenadamente */
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;        /* Centra el bloque completo */
+}
+
+/* ===================================================
+   MODELO DE CAJA EN LAS TARJETAS DE PRODUCTO
+   =================================================== */
+.producto {
+    /* Dimensiones fijas */
+    width: 300px;
+    height: 430px;
+    
+    /* Propiedades del Box Model */
+    margin: 20px;                     /* Espaciado por fuera */
+    padding: 25px;                    /* Espaciado por dentro */
+    border: 1px solid #e1e8ed;        /* Borde sutil */
+    background-color: #ffffff;        /* Fondo blanco de la caja */
+    
+    /* Bordes redondeados y sombras requeridas */
+    border-radius: 12px;              
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Sombra obligatoria */
+    
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto hover interactivo al pasar el mouse */
+.producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Box Model en las imágenes reales de tus gorras/accesorios */
+.producto img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;  
+    background-color: #fcfcfc;
+    border: 1px solid #f0f0f0;
+    padding: 10px;        
+    border-radius: 8px;
+    margin-bottom: 15px;  
+}
+
+/* Textos e información interna */
+.producto h3 {
+    font-size: 1.2rem;
+    color: #111111;
+    margin-bottom: 10px;
+    height: 28px;
+    overflow: hidden;
+}
+
+.producto p {
+    font-size: 0.95rem;
+    color: #666666;
+    line-height: 1.4;
+    margin-bottom: 15px;  
+    height: 55px;         
+    overflow: hidden;
+}
+
+/* Etiqueta de precio estilizada */
+.producto .precio {
+    display: inline-block;
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #0066cc;       
+    padding: 6px 16px;
+    background-color: #e6f2ff;
+    border-radius: 20px;
+}
